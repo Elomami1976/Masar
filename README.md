@@ -1,5 +1,8 @@
 # Masar (مسار) — AI Traffic Congestion Solver for Arab Cities
 
+![Masar banner](docs/banner.png)
+
+[![CI](https://github.com/Elomami1976/Masar/actions/workflows/ci.yml/badge.svg)](https://github.com/Elomami1976/Masar/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **Masar** is an open-source web application that analyzes traffic congestion in user-selected areas of Arab cities and recommends the top 3 infrastructure solutions — each with a location on the map, estimated cost range, and projected improvement percentage.
