@@ -1,0 +1,31 @@
+# Core
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Geospatial
+osmnx==1.9.1
+networkx==3.2.1
+geopandas==0.14.1
+shapely==2.0.2
+rasterio==1.3.9
+
+# HTTP & async
+httpx==0.26.0
+aiofiles==23.2.1
+
+# Caching & rate limiting
+diskcache==5.6.3
+slowapi==0.1.9
+
+# PDF (Phase 2, but including dependency)
+weasyprint==61.1
+
+# Testing
+pytest==8.0.0
+pytest-asyncio==0.23.3
+httpx==0.26.0
+
+# Satellite (Phase 2 dependency, included for future)
+sentinelhub==3.10.0

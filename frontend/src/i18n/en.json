@@ -1,0 +1,43 @@
+{
+  "app": {
+    "title": "Masar",
+    "subtitle": "AI Traffic Congestion Solver for Arab Cities"
+  },
+  "search": {
+    "placeholder": "Search for a city (e.g., Cairo, Riyadh, Dubai...)",
+    "button": "Search"
+  },
+  "map": {
+    "draw_instructions": "Draw a rectangle or polygon over the congested area (max 25 km²)",
+    "analyze_button": "Analyze Area",
+    "analyzing": "Analyzing...",
+    "error_area_exceeded": "Selected area exceeds the maximum (25 km²). Please draw a smaller area."
+  },
+  "results": {
+    "title": "Analysis Results",
+    "congestion_heat": "Congestion Heat Map",
+    "bottlenecks": "Bottlenecks",
+    "solutions": "Proposed Solutions",
+    "no_results": "No results found. Try selecting a different area.",
+    "cost_range": "Cost Range",
+    "improvement": "Expected Improvement",
+    "score": "Score",
+    "solution_road_widening": "Road Widening",
+    "solution_overpass_bridge": "Overpass / Bridge",
+    "solution_tunnel": "Tunnel",
+    "solution_smart_signals": "Smart Signals",
+    "solution_one_way_conversion": "One-Way Conversion",
+    "solution_roundabout_redesign": "Roundabout Redesign",
+    "solution_new_parallel_route": "New Parallel Route",
+    "solution_bus_lane": "Bus Lane"
+  },
+  "status": {
+    "pending": "Pending",
+    "processing": "Processing...",
+    "completed": "Completed",
+    "failed": "Failed"
+  },
+  "language": {
+    "switch": "العربية"
+  }
+}

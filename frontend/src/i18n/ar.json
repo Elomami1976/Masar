@@ -1,0 +1,43 @@
+{
+  "app": {
+    "title": "مسار",
+    "subtitle": "محلل الازدحام المروري للمدن العربية"
+  },
+  "search": {
+    "placeholder": "ابحث عن مدينة (مثال: القاهرة، الرياض، دبي...)",
+    "button": "بحث"
+  },
+  "map": {
+    "draw_instructions": "ارسم مستطيلاً أو مضلعاً على المنطقة المزدحمة (الحد الأقصى ٢٥ كم²)",
+    "analyze_button": "حلّل المنطقة",
+    "analyzing": "جارٍ التحليل...",
+    "error_area_exceeded": "المساحة المحددة تتجاوز الحد الأقصى (٢٥ كم²). يرجى رسم منطقة أصغر."
+  },
+  "results": {
+    "title": "نتائج التحليل",
+    "congestion_heat": "خريطة الازدحام",
+    "bottlenecks": "نقاط الاختناق",
+    "solutions": "الحلول المقترحة",
+    "no_results": "لم يتم العثور على نتائج. حاول تحديد منطقة مختلفة.",
+    "cost_range": "نطاق التكلفة",
+    "improvement": "التحسن المتوقع",
+    "score": "درجة التقييم",
+    "solution_road_widening": "توسعة الطريق",
+    "solution_overpass_bridge": "جسر علوي",
+    "solution_tunnel": "نفق",
+    "solution_smart_signals": "إشارات ذكية",
+    "solution_one_way_conversion": "اتجاه واحد",
+    "solution_roundabout_redesign": "إعادة تصميم دوار",
+    "solution_new_parallel_route": "طريق موازٍ",
+    "solution_bus_lane": "مسار حافلات"
+  },
+  "status": {
+    "pending": "قيد الانتظار",
+    "processing": "جارٍ المعالجة...",
+    "completed": "اكتمل",
+    "failed": "فشل"
+  },
+  "language": {
+    "switch": "English"
+  }
+}
